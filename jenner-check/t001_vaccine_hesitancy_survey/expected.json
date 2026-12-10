@@ -1,0 +1,9 @@
+{
+  "_captured_at": "2026-12-10T04:43:34Z",
+  "_captured_run_id": "r_1b00c71b2c2a44a9a7899bdfa101dc0d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": ["NOTE: The data set WORK.ALL has 100 observations and 35 variables.", "NOTE: PROCEDURE SURVEYLOGISTIC used (Total process time):", "NOTE: PROCEDURE GENMOD used (Total process time):", "NOTE: Algorithm converged."],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
