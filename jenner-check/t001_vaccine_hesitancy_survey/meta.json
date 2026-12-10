@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_vaccine_hesitancy_survey",
+  "source_file": "2021globalCOVID19vaccinehesitancycode.sas",
+  "source_blob_sha": "84ef67867fe86c49671eb914b528598fbee7c144",
+  "source_commit": "fc7a9183da1e6af28aab877b93089fe6c83af72f",
+  "notes": "The full analysis script, byte-identical. autoexec.sas builds a 100-row stand-in for the survey table 'all' (2 countries x 50 respondents) with the variables the script reads; no edits to the analysis."
+}

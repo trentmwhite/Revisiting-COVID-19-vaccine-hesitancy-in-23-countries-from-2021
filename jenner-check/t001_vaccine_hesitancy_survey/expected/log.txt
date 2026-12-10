@@ -1,0 +1,280 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* stand-in for the survey table "all" that the script reads (the upstream
+4             workbook import is not part of the repo); 2 countries x 50 respondents */
+5          data all;
+6            length country $12 Age_Groups $6 Education $45 q30 $70 q18 $3 q1920 $4 q24 $3 q25 $3
+7                   q21rec $12 q22rec $12 q28rec $6 q23rec $80;
+8            do ci = 1 to 2;
+9              country = scan('Brazil Canada', ci);
+10             do j = 1 to 50;
+11               k = (ci-1)*50 + j;
+12               WEIGHTS = 0.6 + mod(k*7, 10)/10;
+13               q27 = 18 + mod(k*11, 50);
+14               Age_Groups = ifc(q27 < 30, '18-29', ifc(q27 < 60, '30-59', '60+'));
+15               q28 = 1 + mod(k, 2);
+16               q28rec = ifc(q28 = 1, 'Female', 'Male');
+17               Education = ifc(mod(k*5, 3) = 0, 'No University Degree', 'University Degree');
+18               q30 = ifc(mod(k*3, 4) = 0, 'Yes, my monthly income is more than Countries Median Income', 'Yes, my monthly income is less than Countries Median Income');
+19               q18 = ifc(mod(k*13, 5) < 2, 'Yes', 'No');
+20               q19 = 1 + mod(k*3, 3);
+21               q20 = 1 + mod(k*5, 3);
+22               q21 = 1 + mod(k*7, 3);
+23               q22 = 1 + mod(k*2, 3);
+24               q1920 = ifc(q19 + q20 > 4, 'Some', 'None');
+25               q21rec = ifc(q21 = 3, 'Often', 'Rarely/Some');
+26               q22rec = ifc(q22 = 3, 'Often', 'Rarely/Some');
+27               q24 = ifc(mod(k*17, 4) = 0, 'Yes', 'No');
+28               q25 = ifc(mod(k*19, 5) = 0, 'Yes', 'No');
+29               q23 = 1 + mod(k, 4);
+30               q7 = 1 + (mod(k*7, 4) = 0);
+31               q8 = 1 + mod(k*3, 5);
+32               q9 = 1 + mod(k*5, 7);
+33               q10 = 1 + mod(k*3, 5);
+34               q11 = 1 + mod(k*7, 5);
+35               q12 = 1 + mod(k*5, 5);
+36               q13 = 1 + mod(k*11, 5);
+37               q14 = 1 + mod(k*13, 5);
+38               q15 = 1 + mod(k*17, 5);
+39               q16 = 1 + mod(k*19, 5);
+40               q17 = 1 + mod(k*23, 5);
+41               q2rec = 1 + mod(k*3, 5);
+42               q4rec = 1 + mod(k*7, 5);
+43               q6rec = 1 + mod(k*11, 5);
+44               q782 = (mod(floor(k*k/7) + k, 5) < 3);
+45               q23rec = choosec(q23, 'Physician', 'Nurse', 'Community Health Worker', 'Other healthcare worker');
+46               output;
+47             end;
+48           end;
+49           drop ci j k;
+50         run;
+
+NOTE: The data set WORK.ALL has 100 observations and 35 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+51
+52         /* Table 1, 2*/
+53         proc surveyfreq data = all;
+54         by country;
+55         weight WEIGHTS;
+56         tables Age_Groups q28 Education q30 q23 q18 q19 q20 q21 q22;
+57         run;
+NOTE: PROCEDURE SURVEYFREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+58
+59         /* Figure 1*/
+60         /* panel a*/
+61         data all; set all;
+62         q78hes=.;
+63         IF (q7=2) and (q8>=3) THEN q78hes = 1;
+64         IF (q7=1) or (q8<3) THEN q78hes = 0;
+65         run;
+
+NOTE: There were 100 observations read from the data set WORK.ALL.
+NOTE: The data set WORK.ALL has 100 observations and 36 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+66         data all; set all;
+67         q78hes2=.;
+68         IF (q7=2) and (q8>=3) THEN q78hes2 = 1;
+69         IF (q7=1)  THEN q78hes2 = 2;
+70         IF (q7=2) and (q8<3) THEN q78hes2 = 3;
+71         run;
+
+NOTE: There were 100 observations read from the data set WORK.ALL.
+NOTE: The data set WORK.ALL has 100 observations and 37 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+72         proc surveyfreq data = all;
+73         by country;
+74         weight WEIGHTS;
+75         tables q78hes q78hes2;
+76         run;
+NOTE: PROCEDURE SURVEYFREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+77         /* panel b*/
+78         proc surveyfreq data = all;
+79         by country;
+80         weight WEIGHTS;
+81         tables q10 q11;
+82         run;
+NOTE: PROCEDURE SURVEYFREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+83         /* panel c*/
+84         proc surveyfreq data = all;
+85         by country;
+86         where q78hes=1;
+87         weight WEIGHTS;
+88         tables q10 q11;
+89         run;
+NOTE: PROCEDURE SURVEYFREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+90         proc surveyfreq data = all;
+91         by country;
+92         where q78hes2=3;
+93         weight WEIGHTS;
+94         tables q10 q11;
+95         run;
+NOTE: PROCEDURE SURVEYFREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+96         /* Figure 3*/
+97         proc surveyfreq data = all;
+98         by country;
+99         where q9<6;
+100        weight WEIGHTS;
+101        tables q9;
+102        run;
+NOTE: PROCEDURE SURVEYFREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+103        proc surveyfreq data = all;
+104        by country;
+105        where q9<6 and q78hes2=2 ;
+106        weight WEIGHTS;
+107        tables q9;
+108        run;
+NOTE: PROCEDURE SURVEYFREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+109        proc surveyfreq data = all;
+110        by country;
+111        where q9<6 and q78hes2=3 ;
+112        weight WEIGHTS;
+113        tables q9;
+114        run;
+NOTE: PROCEDURE SURVEYFREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+115        proc surveyfreq data = all;
+116        by country;
+117        where q9<6 and q78hes2=1 ;
+118        weight WEIGHTS;
+119        tables q9;
+120        run;
+NOTE: PROCEDURE SURVEYFREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+121        /* Figure 4*/
+122        proc surveylogistic data = all;
+123        by country;
+124        weight WEIGHTS;
+125        class Education (ref='No University Degree')q28rec (ref='Female')
+126        q30 (ref='Yes, my monthly income is more than Countries Median Income')
+127        q1920 (ref='None') q18(ref='No') ;
+128        model q782 (desc) = q27 Education q28rec q30 q1920 q18;
+129        ods output oddsratios=oracceptdemo;
+130        run;
+NOTE: PROCEDURE SURVEYLOGISTIC used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+131        /* Figure 5*/
+132        proc surveylogistic data = all;
+133        by country;
+134        weight WEIGHTS;
+135        class Education (ref='No University Degree')q28rec (ref='Female')
+136        q30 (ref='Yes, my monthly income is more than Countries Median Income')
+137        q1920 (ref='None') q18(ref='No')
+138        q24 (ref='No')q25(ref='No')
+139        q21rec (ref='Rarely/Some')q22rec(ref='Rarely/Some');
+140        model q782 (desc) = q27 Education q28rec q30 q1920 q18 q2rec q4rec q6rec q24 q25 q21rec q22rec;
+141        ods output oddsratios=oracceptdemo;
+142        run;
+NOTE: PROCEDURE SURVEYLOGISTIC used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+143        /* Table 3*/
+144        proc surveyfreq data = all;
+145        tables q23;
+146        run;
+NOTE: PROCEDURE SURVEYFREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+147        proc surveyfreq data = all;
+148        where  q23=4;/* q23=2 q23=3 q23=4*/
+149        tables  q78hes q78hes2;
+150        run;
+NOTE: PROCEDURE SURVEYFREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+151
+152        proc genmod data = all;
+153        class country Education (ref='No University Degree')q28rec (ref='Female')
+154        q30 (ref='Yes, my monthly income is more than Countries Median Income') q1920 (ref='None')q18(ref='No')
+155        q23rec (ref='Physician, Nurse, Community Health Worker, Other healthcare worker') ;
+156         model q782  = q23rec q27 Education q28rec q30 q1920 q18/ dist = binomial link = log;
+157         repeated subject = country/ type = cs;
+158        run;
+NOTE: Algorithm converged.
+NOTE: PROCEDURE GENMOD used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+159        /*Figure 6*/
+160        /* panel a*/
+161        proc surveyfreq data = all;
+162        by country;
+163        weight WEIGHTS;
+164        tables q12 q13 q14 q15 q16 q17;
+165        run;
+NOTE: PROCEDURE SURVEYFREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+166        /* panel b*/
+167        proc surveyfreq data = all;
+168        by country;
+169        where q78hes=1;
+170        weight WEIGHTS;
+171        tables q12 q13 q14 q15 q16 q17;
+172        run;
+NOTE: PROCEDURE SURVEYFREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+173        /* end*/
+174
+175

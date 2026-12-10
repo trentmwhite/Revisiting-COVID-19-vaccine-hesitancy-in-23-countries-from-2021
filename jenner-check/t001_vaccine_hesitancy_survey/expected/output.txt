@@ -1,0 +1,1741 @@
+                                                   The Jenner System             04:43 Thursday, December 10, 2026     1
+
+
+------------------------------- country=Brazil -------------------------------
+
+
+                                                The SURVEYFREQ Procedure
+
+  Data Summary
+
+  Number of Observations    50
+  Sum of Weights          52.5
+
+  Table of Age_Groups
+
+                                   Std Err             Std Err
+                        Weighted    of Wgt                  of
+Age_Groups  Frequency  Frequency      Freq   Percent   Percent
+--------------------------------------------------------------
+18-29              12   12.40000   3.32351   23.6190    6.2760
+30-59              30   31.50000   4.00319   60.0000    7.2557
+60+                 8    8.60000   2.91387   16.3810    5.5028
+Total              50   52.50000   2.05163  100.0000
+--------------------------------------------------------------
+
+  Table of q28
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q28    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1             25   25.00000   3.84655   47.6190    7.3824
+2             25   27.50000   4.18025   52.3810    7.3824
+Total         50   52.50000   2.05163  100.0000
+---------------------------------------------------------
+
+  Table of Education
+
+                                             Std Err             Std Err
+                                  Weighted    of Wgt                  of
+Education             Frequency  Frequency      Freq   Percent   Percent
+------------------------------------------------------------------------
+No University Degree         16   16.20000   3.52704   30.8571    6.7532
+University Degree            34   36.30000   3.97135   69.1429    6.7532
+Total                        50   52.50000   2.05163  100.0000
+------------------------------------------------------------------------
+
+  Table of q30
+
+                                                                                    Std Err             Std Err
+                                                                         Weighted    of Wgt                  of
+q30                                                          Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------------------------------------------------------------
+Yes, my monthly income is less than Countries Median Income         38   39.90000   3.67143   76.0000    6.3223
+Yes, my monthly income is more than Countries Median Income         12   12.60000   3.35407   24.0000    6.3223
+Total                                                               50   52.50000   2.05163  100.0000
+---------------------------------------------------------------------------------------------------------------
+
+  Table of q23
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q23    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1             12   12.60000   3.35407   24.0000    6.3223
+2             13   14.30000   3.57431   27.2381    6.6534
+3             13   12.40000   3.15012   23.6190    6.1024
+4             12   13.20000   3.52183   25.1429    6.5309
+Total         50   52.50000   2.05163  100.0000
+---------------------------------------------------------
+
+  Table of q18
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q18    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+No            30   31.50000   3.95188   60.0000    7.2761
+Yes           20   21.00000   3.94865   40.0000    7.2761
+Total         50   52.50000   2.05163  100.0000
+---------------------------------------------------------
+
+  Table of q19
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q19    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1             50   52.50000   2.05163  100.0000    0.0000
+Total         50   52.50000   2.05163  100.0000
+---------------------------------------------------------
+
+  Table of q20
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q20    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1             16   16.20000   3.52704   30.8571    6.7532
+2             17   18.60000   3.89149   35.4286    7.1421
+3             17   17.70000   3.75040   33.7143    7.0079
+Total         50   52.50000   2.05163  100.0000
+---------------------------------------------------------
+
+  Table of q21
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q21    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1             16   16.20000   3.52704   30.8571    6.7532
+2             17   17.70000   3.75040   33.7143    7.0079
+3             17   18.60000   3.89149   35.4286    7.1421
+Total         50   52.50000   2.05163  100.0000
+---------------------------------------------------------
+
+  Table of q22
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q22    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1             16   16.20000   3.52704   30.8571    6.7532
+2             17   18.60000   3.89149   35.4286    7.1421
+3             17   17.70000   3.75040   33.7143    7.0079
+Total         50   52.50000   2.05163  100.0000
+---------------------------------------------------------
+
+
+
+------------------------------- country=Canada -------------------------------
+
+
+                                                The SURVEYFREQ Procedure
+
+  Data Summary
+
+  Number of Observations    50
+  Sum of Weights          52.5
+
+  Table of Age_Groups
+
+                                   Std Err             Std Err
+                        Weighted    of Wgt                  of
+Age_Groups  Frequency  Frequency      Freq   Percent   Percent
+--------------------------------------------------------------
+18-29              12   12.40000   3.32351   23.6190    6.2760
+30-59              30   31.50000   4.00319   60.0000    7.2557
+60+                 8    8.60000   2.91387   16.3810    5.5028
+Total              50   52.50000   2.05163  100.0000
+--------------------------------------------------------------
+
+  Table of q28
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q28    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1             25   25.00000   3.84655   47.6190    7.3824
+2             25   27.50000   4.18025   52.3810    7.3824
+Total         50   52.50000   2.05163  100.0000
+---------------------------------------------------------
+
+  Table of Education
+
+                                             Std Err             Std Err
+                                  Weighted    of Wgt                  of
+Education             Frequency  Frequency      Freq   Percent   Percent
+------------------------------------------------------------------------
+No University Degree         17   17.70000   3.75040   33.7143    7.0079
+University Degree            33   34.80000   3.90959   66.2857    7.0079
+Total                        50   52.50000   2.05163  100.0000
+------------------------------------------------------------------------
+
+  Table of q30
+
+                                                                                    Std Err             Std Err
+                                                                         Weighted    of Wgt                  of
+q30                                                          Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------------------------------------------------------------
+Yes, my monthly income is less than Countries Median Income         37   40.10000   3.81856   76.3810    6.1024
+Yes, my monthly income is more than Countries Median Income         13   12.40000   3.15012   23.6190    6.1024
+Total                                                               50   52.50000   2.05163  100.0000
+---------------------------------------------------------------------------------------------------------------
+
+  Table of q23
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q23    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1             13   12.40000   3.15012   23.6190    6.1024
+2             12   13.20000   3.52183   25.1429    6.5309
+3             12   12.60000   3.35407   24.0000    6.3223
+4             13   14.30000   3.57431   27.2381    6.6534
+Total         50   52.50000   2.05163  100.0000
+---------------------------------------------------------
+
+  Table of q18
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q18    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+No            30   31.50000   3.95188   60.0000    7.2761
+Yes           20   21.00000   3.94865   40.0000    7.2761
+Total         50   52.50000   2.05163  100.0000
+---------------------------------------------------------
+
+  Table of q19
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q19    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1             50   52.50000   2.05163  100.0000    0.0000
+Total         50   52.50000   2.05163  100.0000
+---------------------------------------------------------
+
+  Table of q20
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q20    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1             17   17.70000   3.75040   33.7143    7.0079
+2             16   16.20000   3.52704   30.8571    6.7532
+3             17   18.60000   3.89149   35.4286    7.1421
+Total         50   52.50000   2.05163  100.0000
+---------------------------------------------------------
+
+  Table of q21
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q21    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1             17   17.70000   3.75040   33.7143    7.0079
+2             17   18.60000   3.89149   35.4286    7.1421
+3             16   16.20000   3.52704   30.8571    6.7532
+Total         50   52.50000   2.05163  100.0000
+---------------------------------------------------------
+
+  Table of q22
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q22    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1             17   17.70000   3.75040   33.7143    7.0079
+2             16   16.20000   3.52704   30.8571    6.7532
+3             17   18.60000   3.89149   35.4286    7.1421
+Total         50   52.50000   2.05163  100.0000
+---------------------------------------------------------
+
+
+                                                   The Jenner System             04:43 Thursday, December 10, 2026     2
+
+
+------------------------------- country=Brazil -------------------------------
+
+
+                                                The SURVEYFREQ Procedure
+
+  Data Summary
+
+  Number of Observations    50
+  Sum of Weights          52.5
+
+  Table of q78hes
+
+                               Std Err             Std Err
+                    Weighted    of Wgt                  of
+q78hes  Frequency  Frequency      Freq   Percent   Percent
+----------------------------------------------------------
+0              42   43.10000   3.29158   82.0952    5.8578
+1               8    9.40000   3.14818   17.9048    5.8578
+Total          50   52.50000   2.05163  100.0000
+----------------------------------------------------------
+
+  Table of q78hes2
+
+                                Std Err             Std Err
+                     Weighted    of Wgt                  of
+q78hes2  Frequency  Frequency      Freq   Percent   Percent
+-----------------------------------------------------------
+1                8    9.40000   3.14818   17.9048    5.8578
+2               38   39.90000   3.67143   76.0000    6.3223
+3                4    3.20000   1.60204    6.0952    3.1076
+Total           50   52.50000   2.05163  100.0000
+-----------------------------------------------------------
+
+
+
+------------------------------- country=Canada -------------------------------
+
+
+                                                The SURVEYFREQ Procedure
+
+  Data Summary
+
+  Number of Observations    50
+  Sum of Weights          52.5
+
+  Table of q78hes
+
+                               Std Err             Std Err
+                    Weighted    of Wgt                  of
+q78hes  Frequency  Frequency      Freq   Percent   Percent
+----------------------------------------------------------
+0              43   44.90000   3.22772   85.5238    5.2472
+1               7    7.60000   2.77834   14.4762    5.2472
+Total          50   52.50000   2.05163  100.0000
+----------------------------------------------------------
+
+  Table of q78hes2
+
+                                Std Err             Std Err
+                     Weighted    of Wgt                  of
+q78hes2  Frequency  Frequency      Freq   Percent   Percent
+-----------------------------------------------------------
+1                7    7.60000   2.77834   14.4762    5.2472
+2               37   40.10000   3.81856   76.3810    6.1024
+3                6    4.80000   1.92173    9.1429    3.7652
+Total           50   52.50000   2.05163  100.0000
+-----------------------------------------------------------
+
+
+                                                   The Jenner System             04:43 Thursday, December 10, 2026     3
+
+
+------------------------------- country=Brazil -------------------------------
+
+
+                                                The SURVEYFREQ Procedure
+
+  Data Summary
+
+  Number of Observations    50
+  Sum of Weights          52.5
+
+  Table of q10
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q10    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1             10    8.50000   2.55650   16.1905    5.0400
+2             10   12.50000   3.65963   23.8095    6.6293
+3             10   11.50000   3.38137   21.9048    6.2719
+4             10   10.50000   3.10447   20.0000    5.8866
+5             10    9.50000   2.82933   18.0952    5.4753
+Total         50   52.50000   2.05163  100.0000
+---------------------------------------------------------
+
+  Table of q11
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q11    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1             10    8.50000   2.55650   16.1905    5.0400
+2             10    9.50000   2.82933   18.0952    5.4753
+3             10   10.50000   3.10447   20.0000    5.8866
+4             10   11.50000   3.38137   21.9048    6.2719
+5             10   12.50000   3.65963   23.8095    6.6293
+Total         50   52.50000   2.05163  100.0000
+---------------------------------------------------------
+
+
+
+------------------------------- country=Canada -------------------------------
+
+
+                                                The SURVEYFREQ Procedure
+
+  Data Summary
+
+  Number of Observations    50
+  Sum of Weights          52.5
+
+  Table of q10
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q10    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1             10    8.50000   2.55650   16.1905    5.0400
+2             10   12.50000   3.65963   23.8095    6.6293
+3             10   11.50000   3.38137   21.9048    6.2719
+4             10   10.50000   3.10447   20.0000    5.8866
+5             10    9.50000   2.82933   18.0952    5.4753
+Total         50   52.50000   2.05163  100.0000
+---------------------------------------------------------
+
+  Table of q11
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q11    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1             10    8.50000   2.55650   16.1905    5.0400
+2             10    9.50000   2.82933   18.0952    5.4753
+3             10   10.50000   3.10447   20.0000    5.8866
+4             10   11.50000   3.38137   21.9048    6.2719
+5             10   12.50000   3.65963   23.8095    6.6293
+Total         50   52.50000   2.05163  100.0000
+---------------------------------------------------------
+
+
+                                                   The Jenner System             04:43 Thursday, December 10, 2026     4
+
+
+------------------------------- country=Brazil -------------------------------
+
+
+                                                The SURVEYFREQ Procedure
+
+  Data Summary
+
+  Number of Observations    8
+  Sum of Weights          9.4
+
+  Table of q10
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q10    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+3              3    4.20000   2.04939   44.6809   19.4251
+4              2    1.60000   1.04745   17.0213   12.3376
+5              3    3.60000   1.75662   38.2979   18.6697
+Total          8    9.40000   0.70508  100.0000
+---------------------------------------------------------
+
+  Table of q11
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q11    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+2              3    3.60000   1.75662   38.2979   18.6697
+3              2    1.60000   1.04745   17.0213   12.3376
+4              3    4.20000   2.04939   44.6809   19.4251
+Total          8    9.40000   0.70508  100.0000
+---------------------------------------------------------
+
+
+
+------------------------------- country=Canada -------------------------------
+
+
+                                                The SURVEYFREQ Procedure
+
+  Data Summary
+
+  Number of Observations    7
+  Sum of Weights          7.6
+
+  Table of q10
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q10    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+3              2    2.80000   1.80739   36.8421   21.1526
+4              3    2.40000   1.13137   31.5789   17.8472
+5              2    2.40000   1.54919   31.5789   19.7474
+Total          7    7.60000   0.73937  100.0000
+---------------------------------------------------------
+
+  Table of q11
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q11    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+2              2    2.40000   1.54919   31.5789   19.7474
+3              3    2.40000   1.13137   31.5789   17.8472
+4              2    2.80000   1.80739   36.8421   21.1526
+Total          7    7.60000   0.73937  100.0000
+---------------------------------------------------------
+
+
+                                                   The Jenner System             04:43 Thursday, December 10, 2026     5
+
+
+------------------------------- country=Brazil -------------------------------
+
+
+                                                The SURVEYFREQ Procedure
+
+  Data Summary
+
+  Number of Observations    4
+  Sum of Weights          3.2
+
+  Table of q10
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q10    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1              2    1.20000   0.69282   37.5000   27.0633
+2              2    2.00000   1.15470   62.5000   27.0633
+Total          4    3.20000   0.46188  100.0000
+---------------------------------------------------------
+
+  Table of q11
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q11    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1              2    1.20000   0.69282   37.5000   27.0633
+5              2    2.00000   1.15470   62.5000   27.0633
+Total          4    3.20000   0.46188  100.0000
+---------------------------------------------------------
+
+
+
+------------------------------- country=Canada -------------------------------
+
+
+                                                The SURVEYFREQ Procedure
+
+  Data Summary
+
+  Number of Observations    6
+  Sum of Weights          4.8
+
+  Table of q10
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q10    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1              3    1.80000   0.80498   37.5000   20.9631
+2              3    3.00000   1.34164   62.5000   20.9631
+Total          6    4.80000   0.53666  100.0000
+---------------------------------------------------------
+
+  Table of q11
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q11    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1              3    1.80000   0.80498   37.5000   20.9631
+5              3    3.00000   1.34164   62.5000   20.9631
+Total          6    4.80000   0.53666  100.0000
+---------------------------------------------------------
+
+
+                                                   The Jenner System             04:43 Thursday, December 10, 2026     6
+
+
+------------------------------- country=Brazil -------------------------------
+
+
+                                                The SURVEYFREQ Procedure
+
+  Data Summary
+
+  Number of Observations    35
+  Sum of Weights          37.2
+
+  Table of q9
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q9     Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1              7    8.40000   2.93077   22.5806    7.6497
+2              7    7.80000   2.80839   20.9677    7.3904
+3              7    7.50000   2.72677   20.1613    7.2221
+4              7    6.90000   2.51607   18.5484    6.7904
+5              7    6.60000   2.38278   17.7419    6.5176
+Total         35   37.20000   1.84917  100.0000
+---------------------------------------------------------
+
+
+
+------------------------------- country=Canada -------------------------------
+
+
+                                                The SURVEYFREQ Procedure
+
+  Data Summary
+
+  Number of Observations    36
+  Sum of Weights          36.3
+
+  Table of q9
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q9     Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1              7    7.50000   2.73407   20.6612    7.3214
+2              7    6.90000   2.52275   19.0083    6.8901
+3              7    6.60000   2.38926   18.1818    6.6159
+4              8    7.60000   2.49159   20.9366    6.9410
+5              7    7.70000   2.70296   21.2121    7.2935
+Total         36   36.30000   1.72337  100.0000
+---------------------------------------------------------
+
+
+                                                   The Jenner System             04:43 Thursday, December 10, 2026     7
+
+
+------------------------------- country=Brazil -------------------------------
+
+
+                                                The SURVEYFREQ Procedure
+
+  Data Summary
+
+  Number of Observations  27
+  Sum of Weights          29
+
+  Table of q9
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q9     Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1              6    7.20000   2.69615   24.8276    9.0057
+2              6    6.40000   2.48007   22.0690    8.4609
+3              5    5.70000   2.45983   19.6552    8.2921
+4              5    4.70000   2.06137   16.2069    7.2046
+5              5    5.00000   2.15549   17.2414    7.4871
+Total         27   29.00000   1.62788  100.0000
+---------------------------------------------------------
+
+
+
+------------------------------- country=Canada -------------------------------
+
+
+                                                The SURVEYFREQ Procedure
+
+  Data Summary
+
+  Number of Observations    27
+  Sum of Weights          28.1
+
+  Table of q9
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q9     Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1              5    5.30000   2.32147   18.8612    8.1081
+2              5    5.30000   2.30351   18.8612    8.0676
+3              6    5.80000   2.24979   20.6406    8.0550
+4              6    6.00000   2.26648   21.3523    8.1350
+5              5    5.70000   2.38263   20.2847    8.3158
+Total         27   28.10000   1.51327  100.0000
+---------------------------------------------------------
+
+
+                                                   The Jenner System             04:43 Thursday, December 10, 2026     8
+
+
+------------------------------- country=Brazil -------------------------------
+
+
+                                                The SURVEYFREQ Procedure
+
+  Data Summary
+
+  Number of Observations    3
+  Sum of Weights          2.2
+
+  Table of q9
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q9     Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+3              1    0.60000   0.60000   27.2727   30.0604
+5              2    1.60000   0.87178   72.7273   30.0604
+Total          3    2.20000   0.40000  100.0000
+---------------------------------------------------------
+
+
+
+------------------------------- country=Canada -------------------------------
+
+
+                                                The SURVEYFREQ Procedure
+
+  Data Summary
+
+  Number of Observations    4
+  Sum of Weights          3.2
+
+  Table of q9
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q9     Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+2              2    1.60000   0.97980   50.0000   29.7560
+4              2    1.60000   0.97980   50.0000   29.7560
+Total          4    3.20000   0.46188  100.0000
+---------------------------------------------------------
+
+
+                                                   The Jenner System             04:43 Thursday, December 10, 2026     9
+
+
+------------------------------- country=Brazil -------------------------------
+
+
+                                                The SURVEYFREQ Procedure
+
+  Data Summary
+
+  Number of Observations  5
+  Sum of Weights          6
+
+  Table of q9
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q9     Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1              1    1.20000   1.20000   20.0000   20.0832
+2              1    1.40000   1.40000   23.3333   22.4413
+3              1    1.20000   1.20000   20.0000   20.0832
+4              2    2.20000   1.42829   36.6667   24.2499
+Total          5    6.00000   0.54772  100.0000
+---------------------------------------------------------
+
+
+
+------------------------------- country=Canada -------------------------------
+
+
+                                                The SURVEYFREQ Procedure
+
+  Data Summary
+
+  Number of Observations  5
+  Sum of Weights          5
+
+  Table of q9
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q9     Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1              2    2.20000   1.42829   44.0000   25.9032
+3              1    0.80000   0.80000   16.0000   16.9025
+5              2    2.00000   1.26491   40.0000   25.1714
+Total          5    5.00000   0.63246  100.0000
+---------------------------------------------------------
+
+
+                                                   The Jenner System             04:43 Thursday, December 10, 2026    10
+
+------------------------------- country=Brazil -------------------------------
+                                              The SURVEYLOGISTIC Procedure
+                                                   Model Information
+
+                                   Data Set                   WORK.ALL                         
+                                   Response Variable          q782                             
+                                   Number of Response Levels  2                                
+                                   Weight Variable            WEIGHTS                          
+                                   Model                      Binary Logit                     
+                                   Optimization Technique     Fisher's Scoring                 
+                                   Variance Adjustment        Degrees of Freedom (DF)          
+
+                                         Number of Observations Read        50
+                                         Number of Observations Used        50
+                                         Sum of Weights Read              52.5
+                                         Sum of Weights Used              52.5
+
+                                                    Response Profile                   
+
+                                 Ordered Value  q782      Total Frequency  Total Weight
+                                 -------------  --------  ---------------  ------------
+                                             1  1                      29       30.9000
+                                             2  0                      21       21.6000
+
+                                            Probability modeled is q782='1'.
+
+                                                Class Level Information                                 
+
+                                                                                        Design Variables
+                Class      Value                                                                        
+                ---------  -----------------------------------------------------------  ----------------
+                Education  No University Degree                                                       -1
+                           University Degree                                                           1
+                q28rec     Female                                                                     -1
+                           Male                                                                        1
+                q30        Yes, my monthly income is less than Countries Median Income                 1
+                           Yes, my monthly income is more than Countries Median Income                -1
+                q1920      None                                                                         
+                q18        No                                                                         -1
+                           Yes                                                                         1
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                73.124                    76.443
+                                  SC                 75.085                    88.208
+                                  -2 Log L           71.124                    64.443
+
+                                         Testing Global Null Hypothesis: BETA=0         
+
+                                Test               F Value    Num DF    Den DF    Pr > F
+                                ----------------  --------  --------  --------  --------
+                                Likelihood Ratio      1.27         5     Infty    0.2724
+                                Score                 1.16         5        45    0.3439
+                                Wald                  1.11         5        45    0.3686
+
+                                              Type 3 Analysis of Effects            
+
+                                   Effect      F Value    Num DF    Den DF    Pr > F
+                                   ---------  --------  --------  --------  --------
+                                   q27            0.03         1        49    0.8556
+                                   Education      0.00         1        49    0.9917
+                                   q28rec         0.17         1        49    0.6818
+                                   q30            3.64         1        49    0.0624
+                                   q18            0.18         1        49    0.6750
+
+                                        Analysis of Maximum Likelihood Estimates                                      
+
+  Parameter                                                               Estimate  Standard Error   t Value  Pr > |t|
+  ---------  -----------------------------------------------------------  --------  --------------  --------  --------
+  Intercept                                                                 1.1718          1.3542      0.87    0.3911
+  q27                                                                     -0.00468          0.0256     -0.18    0.8556
+  Education  University Degree                                             0.00374          0.3595      0.01    0.9917
+  q28rec     Male                                                           0.1595          0.3868      0.41    0.6818
+  q30        Yes, my monthly income is less than Countries Median Income   -1.0593          0.5555     -1.91    0.0624
+  q18        Yes                                                           -0.1508          0.3575     -0.42    0.6750
+
+                                  NOTE: The degrees of freedom for the t tests is 49.
+
+                                                                        Odds Ratio Estimates                                                                         
+
+                                                                                                                                                95% Confidence Limits
+Effect                                                                                                                          Point Estimate                       
+------------------------------------------------------------------------------------------------------------------------------  --------------  ----------  ---------
+q27                                                                                                                                      0.995       0.945      1.048
+Education University Degree vs No University Degree                                                                                      1.008       0.238      4.274
+q28rec Male vs Female                                                                                                                    1.376       0.291      6.511
+q30 Yes, my monthly income is less than Countries Median Income vs Yes, my monthly income is more than Countries Median Income           0.120       0.013      1.121
+q18 Yes vs No                                                                                                                            0.740       0.176      3.112
+
+                         NOTE: The degrees of freedom in computing the confidence limits is 49.
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      65.7  Somers' D     0.315
+                             Percent Discordant      34.2  Gamma         0.316
+                             Percent Tied             0.2  Tau-a         0.157
+                             Pairs                    609  c             0.658
+
+
+------------------------------- country=Canada -------------------------------
+                                              The SURVEYLOGISTIC Procedure
+                                                   Model Information
+
+                                   Data Set                   WORK.ALL                         
+                                   Response Variable          q782                             
+                                   Number of Response Levels  2                                
+                                   Weight Variable            WEIGHTS                          
+                                   Model                      Binary Logit                     
+                                   Optimization Technique     Fisher's Scoring                 
+                                   Variance Adjustment        Degrees of Freedom (DF)          
+
+                                         Number of Observations Read        50
+                                         Number of Observations Used        50
+                                         Sum of Weights Read              52.5
+                                         Sum of Weights Used              52.5
+
+                                                    Response Profile                   
+
+                                 Ordered Value  q782      Total Frequency  Total Weight
+                                 -------------  --------  ---------------  ------------
+                                             1  1                      27       28.8000
+                                             2  0                      23       23.7000
+
+                                            Probability modeled is q782='1'.
+
+                                                Class Level Information                                 
+
+                                                                                        Design Variables
+                Class      Value                                                                        
+                ---------  -----------------------------------------------------------  ----------------
+                Education  No University Degree                                                       -1
+                           University Degree                                                           1
+                q28rec     Female                                                                     -1
+                           Male                                                                        1
+                q30        Yes, my monthly income is less than Countries Median Income                 1
+                           Yes, my monthly income is more than Countries Median Income                -1
+                q1920      None                                                                         
+                q18        No                                                                         -1
+                           Yes                                                                         1
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                74.284                    77.698
+                                  SC                 76.245                    89.463
+                                  -2 Log L           72.284                    65.698
+
+                                         Testing Global Null Hypothesis: BETA=0         
+
+                                Test               F Value    Num DF    Den DF    Pr > F
+                                ----------------  --------  --------  --------  --------
+                                Likelihood Ratio      1.25         5     Infty    0.2806
+                                Score                 1.07         5        45    0.3918
+                                Wald                  0.81         5        45    0.5468
+
+                                              Type 3 Analysis of Effects            
+
+                                   Effect      F Value    Num DF    Den DF    Pr > F
+                                   ---------  --------  --------  --------  --------
+                                   q27            0.03         1        49    0.8696
+                                   Education      0.01         1        49    0.9063
+                                   q28rec         3.44         1        49    0.0696
+                                   q30            3.91         1        49    0.0538
+                                   q18            0.06         1        49    0.8050
+
+                                        Analysis of Maximum Likelihood Estimates                                      
+
+  Parameter                                                               Estimate  Standard Error   t Value  Pr > |t|
+  ---------  -----------------------------------------------------------  --------  --------------  --------  --------
+  Intercept                                                                -0.0838          0.9952     -0.08    0.9332
+  q27                                                                     -0.00365          0.0221     -0.17    0.8696
+  Education  University Degree                                             -0.0428          0.3614     -0.12    0.9063
+  q28rec     Male                                                          -0.8635          0.4655     -1.86    0.0696
+  q30        Yes, my monthly income is less than Countries Median Income    1.0312          0.5218      1.98    0.0538
+  q18        Yes                                                           -0.0822          0.3313     -0.25    0.8050
+
+                                  NOTE: The degrees of freedom for the t tests is 49.
+
+                                                                        Odds Ratio Estimates                                                                         
+
+                                                                                                                                                95% Confidence Limits
+Effect                                                                                                                          Point Estimate                       
+------------------------------------------------------------------------------------------------------------------------------  --------------  ----------  ---------
+q27                                                                                                                                      0.996       0.953      1.042
+Education University Degree vs No University Degree                                                                                      0.918       0.215      3.923
+q28rec Male vs Female                                                                                                                    0.178       0.027      1.155
+q30 Yes, my monthly income is less than Countries Median Income vs Yes, my monthly income is more than Countries Median Income           7.865       0.966     64.050
+q18 Yes vs No                                                                                                                            0.848       0.224      3.213
+
+                         NOTE: The degrees of freedom in computing the confidence limits is 49.
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      66.2  Somers' D     0.329
+                             Percent Discordant      33.3  Gamma         0.330
+                             Percent Tied             0.5  Tau-a         0.167
+                             Pairs                    621  c             0.664
+
+
+                                                   The Jenner System             04:43 Thursday, December 10, 2026    11
+
+------------------------------- country=Brazil -------------------------------
+                                              The SURVEYLOGISTIC Procedure
+                                                   Model Information
+
+                                   Data Set                   WORK.ALL                         
+                                   Response Variable          q782                             
+                                   Number of Response Levels  2                                
+                                   Weight Variable            WEIGHTS                          
+                                   Model                      Binary Logit                     
+                                   Optimization Technique     Fisher's Scoring                 
+                                   Variance Adjustment        Degrees of Freedom (DF)          
+
+                                         Number of Observations Read        50
+                                         Number of Observations Used        50
+                                         Sum of Weights Read              52.5
+                                         Sum of Weights Used              52.5
+
+                                                    Response Profile                   
+
+                                 Ordered Value  q782      Total Frequency  Total Weight
+                                 -------------  --------  ---------------  ------------
+                                             1  1                      29       30.9000
+                                             2  0                      21       21.6000
+
+                                            Probability modeled is q782='1'.
+
+                                                Class Level Information                                 
+
+                                                                                        Design Variables
+                Class      Value                                                                        
+                ---------  -----------------------------------------------------------  ----------------
+                Education  No University Degree                                                       -1
+                           University Degree                                                           1
+                q28rec     Female                                                                     -1
+                           Male                                                                        1
+                q30        Yes, my monthly income is less than Countries Median Income                 1
+                           Yes, my monthly income is more than Countries Median Income                -1
+                q1920      None                                                                         
+                q18        No                                                                         -1
+                           Yes                                                                         1
+                q24        No                                                                         -1
+                           Yes                                                                         1
+                q25        No                                                                         -1
+                           Yes                                                                         1
+                q21rec     Often                                                                       1
+                           Rarely/Some                                                                -1
+                q22rec     Often                                                                       1
+                           Rarely/Some                                                                -1
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                73.124                    81.290
+                                  SC                 75.085                   100.898
+                                  -2 Log L           71.124                    61.290
+
+                                         Testing Global Null Hypothesis: BETA=0         
+
+                                Test               F Value    Num DF    Den DF    Pr > F
+                                ----------------  --------  --------  --------  --------
+                                Likelihood Ratio      1.04         9     Infty    0.4042
+                                Score                 0.76         9        41    0.6529
+                                Wald                  0.65         9        41    0.7437
+
+                                              Type 3 Analysis of Effects            
+
+                                   Effect      F Value    Num DF    Den DF    Pr > F
+                                   ---------  --------  --------  --------  --------
+                                   q27            0.06         1        49    0.8047
+                                   Education      0.05         1        49    0.8281
+                                   q28rec         0.21         1        49    0.6451
+                                   q30            3.08         1        49    0.0857
+                                   q18            0.72         1        49    0.4012
+                                   q2rec          0.79         1        49    0.3773
+                                   q4rec          0.77         1        49    0.3838
+                                   q6rec          0.07         1        49    0.7946
+                                   q21rec         0.01         1        49    0.9148
+
+                                        Analysis of Maximum Likelihood Estimates                                      
+
+  Parameter                                                               Estimate  Standard Error   t Value  Pr > |t|
+  ---------  -----------------------------------------------------------  --------  --------------  --------  --------
+  Intercept                                                                 1.3767          2.1418      0.64    0.5234
+  q27                                                                     -0.00703          0.0283     -0.25    0.8047
+  Education  University Degree                                             -0.0981          0.4491     -0.22    0.8281
+  q28rec     Male                                                           0.1916          0.4135      0.46    0.6451
+  q30        Yes, my monthly income is less than Countries Median Income   -1.1286          0.6436     -1.75    0.0857
+  q18        Yes                                                           -0.6501          0.7676     -0.85    0.4012
+  q2rec                                                                    -0.4307          0.4834     -0.89    0.3773
+  q4rec                                                                     0.2861          0.3256      0.88    0.3838
+  q6rec                                                                     0.0979          0.3738      0.26    0.7946
+  q24        Yes                                                                 0               .         .         .
+  q25        Yes                                                                 0               .         .         .
+  q21rec     Often                                                          0.0490          0.4562      0.11    0.9148
+  q22rec     Often                                                               0               .         .         .
+
+                                  NOTE: The degrees of freedom for the t tests is 49.
+
+                                                                        Odds Ratio Estimates                                                                         
+
+                                                                                                                                                95% Confidence Limits
+Effect                                                                                                                          Point Estimate                       
+------------------------------------------------------------------------------------------------------------------------------  --------------  ----------  ---------
+q27                                                                                                                                      0.993       0.938      1.051
+Education University Degree vs No University Degree                                                                                      0.822       0.135      4.998
+q28rec Male vs Female                                                                                                                    1.467       0.278      7.729
+q30 Yes, my monthly income is less than Countries Median Income vs Yes, my monthly income is more than Countries Median Income           0.105       0.008      1.390
+q18 Yes vs No                                                                                                                            0.272       0.012      5.959
+q2rec                                                                                                                                    0.650       0.246      1.717
+q4rec                                                                                                                                    1.331       0.692      2.561
+q6rec                                                                                                                                    1.103       0.520      2.337
+q24 Yes vs No                                                                                                                            1.000       1.000      1.000
+q25 Yes vs No                                                                                                                            1.000       1.000      1.000
+q21rec Often vs Rarely/Some                                                                                                              1.103       0.176      6.900
+q22rec Often vs Rarely/Some                                                                                                              1.000       1.000      1.000
+
+                         NOTE: The degrees of freedom in computing the confidence limits is 49.
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      72.4  Somers' D     0.448
+                             Percent Discordant      27.6  Gamma         0.448
+                             Percent Tied             0.0  Tau-a         0.223
+                             Pairs                    609  c             0.724
+
+
+------------------------------- country=Canada -------------------------------
+                                              The SURVEYLOGISTIC Procedure
+                                                   Model Information
+
+                                   Data Set                   WORK.ALL                         
+                                   Response Variable          q782                             
+                                   Number of Response Levels  2                                
+                                   Weight Variable            WEIGHTS                          
+                                   Model                      Binary Logit                     
+                                   Optimization Technique     Fisher's Scoring                 
+                                   Variance Adjustment        Degrees of Freedom (DF)          
+
+                                         Number of Observations Read        50
+                                         Number of Observations Used        50
+                                         Sum of Weights Read              52.5
+                                         Sum of Weights Used              52.5
+
+                                                    Response Profile                   
+
+                                 Ordered Value  q782      Total Frequency  Total Weight
+                                 -------------  --------  ---------------  ------------
+                                             1  1                      27       28.8000
+                                             2  0                      23       23.7000
+
+                                            Probability modeled is q782='1'.
+
+                                                Class Level Information                                 
+
+                                                                                        Design Variables
+                Class      Value                                                                        
+                ---------  -----------------------------------------------------------  ----------------
+                Education  No University Degree                                                       -1
+                           University Degree                                                           1
+                q28rec     Female                                                                     -1
+                           Male                                                                        1
+                q30        Yes, my monthly income is less than Countries Median Income                 1
+                           Yes, my monthly income is more than Countries Median Income                -1
+                q1920      None                                                                         
+                q18        No                                                                         -1
+                           Yes                                                                         1
+                q24        No                                                                         -1
+                           Yes                                                                         1
+                q25        No                                                                         -1
+                           Yes                                                                         1
+                q21rec     Often                                                                       1
+                           Rarely/Some                                                                -1
+                q22rec     Often                                                                       1
+                           Rarely/Some                                                                -1
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                74.284                    81.917
+                                  SC                 76.245                   101.526
+                                  -2 Log L           72.284                    61.917
+
+                                         Testing Global Null Hypothesis: BETA=0         
+
+                                Test               F Value    Num DF    Den DF    Pr > F
+                                ----------------  --------  --------  --------  --------
+                                Likelihood Ratio      1.10         9     Infty    0.3609
+                                Score                 0.81         9        41    0.6133
+                                Wald                  0.78         9        41    0.6395
+
+                                              Type 3 Analysis of Effects            
+
+                                   Effect      F Value    Num DF    Den DF    Pr > F
+                                   ---------  --------  --------  --------  --------
+                                   q27            0.05         1        49    0.8296
+                                   Education      0.01         1        49    0.9275
+                                   q28rec         3.80         1        49    0.0568
+                                   q30            4.77         1        49    0.0337
+                                   q18            1.39         1        49    0.2443
+                                   q2rec          1.26         1        49    0.2672
+                                   q4rec          1.66         1        49    0.2036
+                                   q6rec          0.28         1        49    0.5962
+                                   q21rec         0.11         1        49    0.7397
+
+                                        Analysis of Maximum Likelihood Estimates                                      
+
+  Parameter                                                               Estimate  Standard Error   t Value  Pr > |t|
+  ---------  -----------------------------------------------------------  --------  --------------  --------  --------
+  Intercept                                                                 0.8303          2.1100      0.39    0.6957
+  q27                                                                     -0.00620          0.0286     -0.22    0.8296
+  Education  University Degree                                             -0.0419          0.4580     -0.09    0.9275
+  q28rec     Male                                                          -1.0094          0.5175     -1.95    0.0568
+  q30        Yes, my monthly income is less than Countries Median Income    1.1794          0.5398      2.18    0.0337
+  q18        Yes                                                           -0.9471          0.8037     -1.18    0.2443
+  q2rec                                                                    -0.5475          0.4878     -1.12    0.2672
+  q4rec                                                                     0.4353          0.3378      1.29    0.2036
+  q6rec                                                                    -0.2297          0.4307     -0.53    0.5962
+  q24        Yes                                                                 0               .         .         .
+  q25        Yes                                                                 0               .         .         .
+  q21rec     Often                                                          0.1581          0.4731      0.33    0.7397
+  q22rec     Often                                                               0               .         .         .
+
+                                  NOTE: The degrees of freedom for the t tests is 49.
+
+                                                                        Odds Ratio Estimates                                                                         
+
+                                                                                                                                                95% Confidence Limits
+Effect                                                                                                                          Point Estimate                       
+------------------------------------------------------------------------------------------------------------------------------  --------------  ----------  ---------
+q27                                                                                                                                      0.994       0.938      1.053
+Education University Degree vs No University Degree                                                                                      0.920       0.146      5.796
+q28rec Male vs Female                                                                                                                    0.133       0.017      1.063
+q30 Yes, my monthly income is less than Countries Median Income vs Yes, my monthly income is more than Countries Median Income          10.579       1.208     92.621
+q18 Yes vs No                                                                                                                            0.150       0.006      3.803
+q2rec                                                                                                                                    0.578       0.217      1.542
+q4rec                                                                                                                                    1.545       0.784      3.047
+q6rec                                                                                                                                    0.795       0.334      1.889
+q24 Yes vs No                                                                                                                            1.000       1.000      1.000
+q25 Yes vs No                                                                                                                            1.000       1.000      1.000
+q21rec Often vs Rarely/Some                                                                                                              1.372       0.205      9.183
+q22rec Often vs Rarely/Some                                                                                                              1.000       1.000      1.000
+
+                         NOTE: The degrees of freedom in computing the confidence limits is 49.
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      73.4  Somers' D     0.470
+                             Percent Discordant      26.4  Gamma         0.471
+                             Percent Tied             0.2  Tau-a         0.238
+                             Pairs                    621  c             0.735
+
+
+                                                   The Jenner System             04:43 Thursday, December 10, 2026    12
+
+
+                                                The SURVEYFREQ Procedure
+
+  Data Summary
+
+  Number of Observations  100
+
+  Table of q23
+
+                             Std Err
+                                  of
+q23    Frequency   Percent   Percent
+------------------------------------
+1             25   25.0000    4.3519
+2             25   25.0000    4.3519
+3             25   25.0000    4.3519
+4             25   25.0000    4.3519
+Total        100  100.0000
+------------------------------------
+
+
+                                                   The Jenner System             04:43 Thursday, December 10, 2026    13
+
+
+                                                The SURVEYFREQ Procedure
+
+  Data Summary
+
+  Number of Observations  25
+
+  Table of q78hes
+
+                              Std Err
+                                   of
+q78hes  Frequency   Percent   Percent
+-------------------------------------
+0              25  100.0000    0.0000
+Total          25  100.0000
+-------------------------------------
+
+  Table of q78hes2
+
+                               Std Err
+                                    of
+q78hes2  Frequency   Percent   Percent
+--------------------------------------
+2               25  100.0000    0.0000
+Total           25  100.0000
+--------------------------------------
+
+
+                                                   The Jenner System             04:43 Thursday, December 10, 2026    14
+
+
+                                                  The GENMOD Procedure
+                                                   Model Information      
+
+                                              Item                   Value
+                                              ------------------  --------
+                                              Data Set            WORK.ALL
+                                              Distribution        Binomial
+                                              Link Function            Log
+                                              Dependent Variable      q782
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                                Class Level Information                                                 
+
+Class        Levels  Values                                                                                             
+---------  --------  ---------------------------------------------------------------------------------------------------
+country           2  Brazil Canada                                                                                      
+Education         2  University Degree No University Degree                                                             
+q28rec            2  Male Female                                                                                        
+q30               2  Yes, my monthly income is less than Countries Median Income Yes, my monthly income is more than    
+                     Countries Median Income                                                                            
+q1920             1  None                                                                                               
+q18               2  Yes No                                                                                             
+q23rec            4  Community Health Worker Nurse Other healthcare worker Physician                                    
+
+
+
+
+
+
+
+
+
+
+
+
+                                                    Response Profile            
+
+                                        Ordered Value  q782      Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  0                      44
+                                                    2  1                      56
+
+                                 PROC GENMOD is modeling the probability that q782='0'.
+
+                                         Criteria For Assessing Goodness Of Fit        
+
+                                 Criterion                       DF     Value  Value/DF
+                                 ------------------------  --------  --------  --------
+                                 Deviance                        93  133.2872    1.4332
+                                 Scaled Deviance                 93  133.2872    1.4332
+                                 Pearson Chi-Square              93  100.0316    1.0756
+                                 Scaled Pearson X2               93  100.0316    1.0756
+                                 Log Likelihood                      -66.6436          
+                                 Full Log Likelihood                 -66.6436          
+                                 AIC (smaller is better)             147.2872          
+                                 AICC (smaller is better)            148.5046          
+                                 BIC (smaller is better)             165.5234          
+
+                                                 GEE Model Information              
+
+                                    Item                                       Value
+                                    ----------------------------  ------------------
+                                    Correlation Structure               Exchangeable
+                                    Subject Effect                country (2 levels)
+                                    Number of Clusters                             2
+                                    Correlation Matrix Dimension                  50
+                                    Maximum Cluster Size                          50
+                                    Minimum Cluster Size                          50
+
+                                            Exchangeable Working Correlation
+
+                                            Item            Value
+                                            -----------  --------
+                                            Correlation   -0.0178
+
+                                                    GEE Fit Criteria 
+
+                                                   Item         Value
+                                                   --------  --------
+                                                   QIC       141.2787
+                                                   QICu      147.3146
+
+                                          Analysis Of GEE Parameter Estimates                                     
+                                           Empirical Standard Error Estimates                                     
+
+      Parameter                           Estimate  Standard Error  Lower 95% CL  Upper 95% CL         Z  Pr > |Z|
+      ---------  -----------------------  --------  --------------  ------------  ------------  --------  --------
+      Intercept                            -0.6024          0.3520       -1.2923        0.0875     -1.71    0.0870
+      q23rec     Community Health Worker   -0.1694          0.6815       -1.5052        1.1663     -0.25    0.8037
+      q23rec     Nurse                      0.2997          0.3293       -0.3458        0.9452      0.91    0.3628
+      q23rec     Other healthcare worker    0.0624          0.2614       -0.4499        0.5747      0.24    0.8113
+      q27                                  -0.0064          0.0001       -0.0066       -0.0062    -74.91    <.0001
+      Education  University Degree         -0.1489          0.0443       -0.2357       -0.0622     -3.36    0.0008
+      q18        Yes                        0.2031          0.0948        0.0173        0.3888      2.14    0.0322
+                                                   The Jenner System             04:43 Thursday, December 10, 2026    15
+
+
+------------------------------- country=Brazil -------------------------------
+
+
+                                                The SURVEYFREQ Procedure
+
+  Data Summary
+
+  Number of Observations    50
+  Sum of Weights          52.5
+
+  Table of q12
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q12    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1             50   52.50000   2.05163  100.0000    0.0000
+Total         50   52.50000   2.05163  100.0000
+---------------------------------------------------------
+
+  Table of q13
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q13    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1             10    8.50000   2.55650   16.1905    5.0400
+2             10   10.50000   3.10447   20.0000    5.8866
+3             10   12.50000   3.65963   23.8095    6.6293
+4             10    9.50000   2.82933   18.0952    5.4753
+5             10   11.50000   3.38137   21.9048    6.2719
+Total         50   52.50000   2.05163  100.0000
+---------------------------------------------------------
+
+  Table of q14
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q14    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1             10    8.50000   2.55650   16.1905    5.0400
+2             10   12.50000   3.65963   23.8095    6.6293
+3             10   11.50000   3.38137   21.9048    6.2719
+4             10   10.50000   3.10447   20.0000    5.8866
+5             10    9.50000   2.82933   18.0952    5.4753
+Total         50   52.50000   2.05163  100.0000
+---------------------------------------------------------
+
+  Table of q15
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q15    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1             10    8.50000   2.55650   16.1905    5.0400
+2             10    9.50000   2.82933   18.0952    5.4753
+3             10   10.50000   3.10447   20.0000    5.8866
+4             10   11.50000   3.38137   21.9048    6.2719
+5             10   12.50000   3.65963   23.8095    6.6293
+Total         50   52.50000   2.05163  100.0000
+---------------------------------------------------------
+
+  Table of q16
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q16    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1             10    8.50000   2.55650   16.1905    5.0400
+2             10   11.50000   3.38137   21.9048    6.2719
+3             10    9.50000   2.82933   18.0952    5.4753
+4             10   12.50000   3.65963   23.8095    6.6293
+5             10   10.50000   3.10447   20.0000    5.8866
+Total         50   52.50000   2.05163  100.0000
+---------------------------------------------------------
+
+  Table of q17
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q17    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1             10    8.50000   2.55650   16.1905    5.0400
+2             10   12.50000   3.65963   23.8095    6.6293
+3             10   11.50000   3.38137   21.9048    6.2719
+4             10   10.50000   3.10447   20.0000    5.8866
+5             10    9.50000   2.82933   18.0952    5.4753
+Total         50   52.50000   2.05163  100.0000
+---------------------------------------------------------
+
+
+
+------------------------------- country=Canada -------------------------------
+
+
+                                                The SURVEYFREQ Procedure
+
+  Data Summary
+
+  Number of Observations    50
+  Sum of Weights          52.5
+
+  Table of q12
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q12    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1             50   52.50000   2.05163  100.0000    0.0000
+Total         50   52.50000   2.05163  100.0000
+---------------------------------------------------------
+
+  Table of q13
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q13    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1             10    8.50000   2.55650   16.1905    5.0400
+2             10   10.50000   3.10447   20.0000    5.8866
+3             10   12.50000   3.65963   23.8095    6.6293
+4             10    9.50000   2.82933   18.0952    5.4753
+5             10   11.50000   3.38137   21.9048    6.2719
+Total         50   52.50000   2.05163  100.0000
+---------------------------------------------------------
+
+  Table of q14
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q14    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1             10    8.50000   2.55650   16.1905    5.0400
+2             10   12.50000   3.65963   23.8095    6.6293
+3             10   11.50000   3.38137   21.9048    6.2719
+4             10   10.50000   3.10447   20.0000    5.8866
+5             10    9.50000   2.82933   18.0952    5.4753
+Total         50   52.50000   2.05163  100.0000
+---------------------------------------------------------
+
+  Table of q15
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q15    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1             10    8.50000   2.55650   16.1905    5.0400
+2             10    9.50000   2.82933   18.0952    5.4753
+3             10   10.50000   3.10447   20.0000    5.8866
+4             10   11.50000   3.38137   21.9048    6.2719
+5             10   12.50000   3.65963   23.8095    6.6293
+Total         50   52.50000   2.05163  100.0000
+---------------------------------------------------------
+
+  Table of q16
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q16    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1             10    8.50000   2.55650   16.1905    5.0400
+2             10   11.50000   3.38137   21.9048    6.2719
+3             10    9.50000   2.82933   18.0952    5.4753
+4             10   12.50000   3.65963   23.8095    6.6293
+5             10   10.50000   3.10447   20.0000    5.8866
+Total         50   52.50000   2.05163  100.0000
+---------------------------------------------------------
+
+  Table of q17
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q17    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1             10    8.50000   2.55650   16.1905    5.0400
+2             10   12.50000   3.65963   23.8095    6.6293
+3             10   11.50000   3.38137   21.9048    6.2719
+4             10   10.50000   3.10447   20.0000    5.8866
+5             10    9.50000   2.82933   18.0952    5.4753
+Total         50   52.50000   2.05163  100.0000
+---------------------------------------------------------
+
+
+                                                   The Jenner System             04:43 Thursday, December 10, 2026    16
+
+
+------------------------------- country=Brazil -------------------------------
+
+
+                                                The SURVEYFREQ Procedure
+
+  Data Summary
+
+  Number of Observations    8
+  Sum of Weights          9.4
+
+  Table of q12
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q12    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1              8    9.40000   0.70508  100.0000    0.0000
+Total          8    9.40000   0.70508  100.0000
+---------------------------------------------------------
+
+  Table of q13
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q13    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+2              2    1.60000   1.04745   17.0213   12.3376
+4              3    3.60000   1.75662   38.2979   18.6697
+5              3    4.20000   2.04939   44.6809   19.4251
+Total          8    9.40000   0.70508  100.0000
+---------------------------------------------------------
+
+  Table of q14
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q14    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+3              3    4.20000   2.04939   44.6809   19.4251
+4              2    1.60000   1.04745   17.0213   12.3376
+5              3    3.60000   1.75662   38.2979   18.6697
+Total          8    9.40000   0.70508  100.0000
+---------------------------------------------------------
+
+  Table of q15
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q15    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+2              3    3.60000   1.75662   38.2979   18.6697
+3              2    1.60000   1.04745   17.0213   12.3376
+4              3    4.20000   2.04939   44.6809   19.4251
+Total          8    9.40000   0.70508  100.0000
+---------------------------------------------------------
+
+  Table of q16
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q16    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+2              3    4.20000   2.04939   44.6809   19.4251
+3              3    3.60000   1.75662   38.2979   18.6697
+5              2    1.60000   1.04745   17.0213   12.3376
+Total          8    9.40000   0.70508  100.0000
+---------------------------------------------------------
+
+  Table of q17
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q17    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+3              3    4.20000   2.04939   44.6809   19.4251
+4              2    1.60000   1.04745   17.0213   12.3376
+5              3    3.60000   1.75662   38.2979   18.6697
+Total          8    9.40000   0.70508  100.0000
+---------------------------------------------------------
+
+
+
+------------------------------- country=Canada -------------------------------
+
+
+                                                The SURVEYFREQ Procedure
+
+  Data Summary
+
+  Number of Observations    7
+  Sum of Weights          7.6
+
+  Table of q12
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q12    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+1              7    7.60000   0.73937  100.0000    0.0000
+Total          7    7.60000   0.73937  100.0000
+---------------------------------------------------------
+
+  Table of q13
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q13    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+2              3    2.40000   1.13137   31.5789   17.8472
+4              2    2.40000   1.54919   31.5789   19.7474
+5              2    2.80000   1.80739   36.8421   21.1526
+Total          7    7.60000   0.73937  100.0000
+---------------------------------------------------------
+
+  Table of q14
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q14    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+3              2    2.80000   1.80739   36.8421   21.1526
+4              3    2.40000   1.13137   31.5789   17.8472
+5              2    2.40000   1.54919   31.5789   19.7474
+Total          7    7.60000   0.73937  100.0000
+---------------------------------------------------------
+
+  Table of q15
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q15    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+2              2    2.40000   1.54919   31.5789   19.7474
+3              3    2.40000   1.13137   31.5789   17.8472
+4              2    2.80000   1.80739   36.8421   21.1526
+Total          7    7.60000   0.73937  100.0000
+---------------------------------------------------------
+
+  Table of q16
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q16    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+2              2    2.80000   1.80739   36.8421   21.1526
+3              2    2.40000   1.54919   31.5789   19.7474
+5              3    2.40000   1.13137   31.5789   17.8472
+Total          7    7.60000   0.73937  100.0000
+---------------------------------------------------------
+
+  Table of q17
+
+                              Std Err             Std Err
+                   Weighted    of Wgt                  of
+q17    Frequency  Frequency      Freq   Percent   Percent
+---------------------------------------------------------
+3              2    2.80000   1.80739   36.8421   21.1526
+4              3    2.40000   1.13137   31.5789   17.8472
+5              2    2.40000   1.54919   31.5789   19.7474
+Total          7    7.60000   0.73937  100.0000
+---------------------------------------------------------
+
+
